@@ -1,0 +1,16 @@
+## Author
+
+- **Name:** Allen Chiu
+- **Email:** ac115@illinois.edu
+
+## Purpose
+
+This app visually shows the average price of Craigslist rental housing posts from 2000 to 2018. Filters based on what city/cities, the range of square feet, and the number of bedrooms all allow for the data to be narrowed down to look at how each of these factors affect average rent over time, such as comparing the changes in price over time of similarly sized residences in different cities.
+
+## Data
+
+The data is sourced from Bay Area Craigslist rental housing posts from 2000 to 2018. The dataset is filtered to only include posts with numerical values for price, square foot, and number of bathrooms. The upper square foot limit in the app is set to 3800 in order for an easier to use slider, since 99% of the posts had under 3800 square feet, with the 50th and 75th quantiles at 1000 and 1368 respectively.
+
+## References
+
+- [SF Rents Dataset] (https://github.com/rfordatascience/tidytuesday/tree/master/data/2022/2022-07-05)
